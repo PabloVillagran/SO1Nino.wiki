@@ -1,5 +1,13 @@
 # charByCode
-Esta es la función que retorna un carácter que designa la letra que tiene que colocar, dependiendo de lo que se lea escrito por el usuario esta función requiere que se le asigne un scancode que otra función se encargara de asignar
+Esta es la función que retorna un carácter que designa la letra que tiene que colocar, dependiendo de lo que se lea escrito por el usuario esta función requiere que se le asigne un scancode que otra función se encargara de asignar.
+
+Se encarga de convertir el código de la tecla presionada a un caractér válido. Se debe tomar en cuenta que solo reconoce los caracteres necesarios para la ejecución de las demás funciones.
+* las teclas 0 al 9
+* todas las letras minusculas en el teclado
+* barra espaciadora
+* tecla de guion (para el simbolo negativo)
+* enter
+* backspace
 
 Declaración de funcion charByCode
 
