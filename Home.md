@@ -40,5 +40,4 @@ boot.c
 * [multi](https://github.com/PabloVillagran/SO1Nino/wiki/multi)
 * [divin](https://github.com/PabloVillagran/SO1Nino/wiki/divin)
 * [powe](https://github.com/PabloVillagran/SO1Nino/wiki/powe)
-* [memset](https://github.com/PabloVillagran/SO1Nino/wiki/memset)
 * [clean](https://github.com/PabloVillagran/SO1Nino/wiki/clean)
