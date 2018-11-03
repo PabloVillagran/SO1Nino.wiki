@@ -1,5 +1,5 @@
 # printc
-Es la función que declara en el proyecto con el nombre printc que permite la escritura con enter por lo que genera un mensaje con un determinado fin de la linea y lo inicia en el otro.
+Es la función que declara en el proyecto con el nombre printc que permite la escritura de un único caracter en pantalla en la posición indicada.
 
 declaración de la variable void printc
 
