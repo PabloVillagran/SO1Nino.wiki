@@ -2,7 +2,8 @@
 Es una función de void que tiene como proposito escribir un espacio en blanco, por lo que tiene solo que colocar " ".
 
 Definición de función backSpace
-void backSpace()
+
+`void backSpace()`
 
 Asignación de la funcion backSpace
 
