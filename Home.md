@@ -8,7 +8,7 @@
 *  [die](https://github.com/PabloVillagran/SO1Nino/wiki/die)
 *  [bark](https://github.com/PabloVillagran/SO1Nino/wiki/bark)
 
-## Restircciones:
+## Restricciones:
 * KNino cuenta con reconocimiento parcial del teclado y solo reconoce los caracteres que serán útiles para la ejecución de sus funciones. 
 * Aunque no se ha probado, la función _bark_ debe reproducir un sonido (*beep*) en el hardware físico. En una máquina virtual el controlador de sonido no está al alcance del kernel.
 * Las instrucciones para apagar el equipo avisan a la máquina virtual que debe haber una desconcección del hardware, sin embargo VirtualBox no lo reconoce como un apagado completo del sistema y reinicia su ejecución.
