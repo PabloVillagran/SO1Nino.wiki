@@ -1,4 +1,4 @@
-# itoa
+# itoa (Int to Ascii)
 Es la función declarada en el proyecto con el nombre itoa que tiene la función de la conversión de los enteros a string por lo que requiere un valor, un resultado y una base.
  
 Para comenzar se definió la función de retorno char se tuvo que asignar el caracter de la letra 
