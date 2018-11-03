@@ -5,16 +5,22 @@ Es el nombre del menú del proyecto, el cual ejecutara una serie de comando que 
 `start:`
 
 `;función principal`
+
 `cli       ;cambia una bandera interna para el bloqueo de interrupciones`
+
 `mov esp, stack_space ;asigna puntero para pila de instrucciones`
+
 `call kmain ;llama al kernel`
+
 `je shutdown_success`
 
 Por lo que después se menciono el el archivo de boot.c con la estructura de:
 
-'void kmain(void){//declaración de una función que retorna null llamada kmain'
-'/*declaración de las acciones*/'
-'}'
+`void kmain(void){//declaración de una función que retorna null llamada kmain`
+
+`/*declaración de las acciones*/`
+
+`}`
 
 Declaración del menú Kmain
 
