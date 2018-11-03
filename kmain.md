@@ -1,6 +1,8 @@
 # kmain
 Es el nombre del menú del proyecto, el cual ejecutara una serie de comando que permitirán la escritura y lectura del sistema operativo, por lo que tiene una variedad de funciones que se utilizaran para realizar la acción de calculadora, reiniciado y apagado del sistema operativo. Por lo que primero se declaro en el assembler para que inicial la determinada función del menú por el cual se tuvo que referencia por linken.id. entre ellas se encuentra la declaración de limpiar, dibujar, lectura del teclado, la declaración de opciones a realizar en un determinada acción.
 
+Realiza un ciclo infinito que escucha el teclado e interpreta las instrucciones por comando hasta que se le indica lo contrario con el comando _die_.
+
 ;declaración y llamada del menú principal de boot.c en el assembler
 `start:`
 
