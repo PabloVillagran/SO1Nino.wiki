@@ -1,5 +1,5 @@
-# atoi
-Es la función declarada en el proyecto con el nombre atoi el cual tiene el asignación de los resultados cuando sean negativos y su conversión a positivo
+# atoi (Ascii to Int)
+Es la función encargada de transformar cualquier cadena de caracteres válida en un numero entero. Si el ingreso no es un número la función retornará valores no esperados.
 
 Declaración de función 
 
