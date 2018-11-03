@@ -1,5 +1,5 @@
 # clean
-Es una función de tipo void que como requerimiento requiere un char * t por el cual va ir asignando cuando no sea 0, el valor de 0.
+Es una función de tipo void su función es limpiar la pantalla
 
 Definición de clear
 
@@ -11,7 +11,7 @@ Asignación de funciones de clear
 
     `int i = 0;//inicializar i`
 
-    `while(t[i]!=0){//cuando no sea 0 el arreglo t posición i sera 0.`
+    `while(t[i]!=0){//empieza a limpiar la pantalla
 
         `t[i] = 0;`
 
