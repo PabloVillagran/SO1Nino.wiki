@@ -17,3 +17,6 @@ Si _n2_ es igual a 0 entonces el comando retornará _DIV/0_ ya que la operación
 `Wooffer > div 10 0`  
 `div 10 5`  
 `DIV/0`
+
+***
+
