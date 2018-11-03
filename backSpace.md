@@ -1,5 +1,5 @@
 # backSpace
-Es una función de void que tiene como proposito escribir un espacio en blanco, por lo que tiene solo que colocar " ".
+Es la función encargada del comportamiento de la tecla de borrado.
 
 Definición de función backSpace
 
