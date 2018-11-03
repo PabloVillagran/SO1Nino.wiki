@@ -1,3 +1,4 @@
+# shutdow_success
 Es el declaracion de una funcion llamada shutdow_success generada en el proyecto que ejecuta un comando para causar el apagado del ordenador por lo que genera transferencias de datos del sistema causando el apagado del ordenador como resultado. Por lo que mas adelante se utilizara este comando en el proyecto de c para causar el apagado en el sistema operativo
 
 ;declaracion de la funcionalidad de shutdown_sucess
