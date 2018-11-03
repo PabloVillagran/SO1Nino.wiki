@@ -6,3 +6,5 @@ Implementación básica de cálculo de potencias en donde n1 es la base y n2 es 
 `Wooffer > pow 2 30`  
 `pow 2 30 `  
 `1073741824`
+
+***
