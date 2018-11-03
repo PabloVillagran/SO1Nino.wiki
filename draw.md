@@ -2,7 +2,8 @@
 Es la función declarada la escritura del mensaje a generar dependiendo del inicio de dicha función en el menú llamado kmain
 
 Por lo que primero se comenzó la declaración de la función void draw
-´void draw()´
+
+`void draw()`
 
 Por otro caso también la asignación de dicha función void
 
