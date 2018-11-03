@@ -1,6 +1,8 @@
 # debugKeyPress
 Es la función declarada como debugKeyPress que realiza una determinada acción de depurar al realizarse la actividad pulsación de la tecla en el sistema operativo por lo que asignara un valor determinado y escritura en la pantalla
 
+Cuando la función está activa genera un comportamiento lento del resto de funciones. Se debe desactivar para que el sistema funcione correctamente.
+
 se comienza declarando la funcion void debugKeyPress
 
 `void debugKeyPress()`
