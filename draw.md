@@ -1,6 +1,8 @@
 # draw
 Es la función declarada la escritura del mensaje a generar dependiendo del inicio de dicha función en el menú llamado kmain
 
+Manda a imprimir los contenidos de la variable output en pantalla. La variable output está declarada como "Wooffer >".
+
 Por lo que primero se comenzó la declaración de la función void draw
 
 `void draw()`
