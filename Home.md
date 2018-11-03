@@ -15,24 +15,24 @@
 
 ## Funciones del kernel:
 boot.asm
-1. start
-2. reboot
-3. shutdown_success
+1. [start](https://github.com/PabloVillagran/SO1Nino/wiki/Start)
+2. [reboot](https://github.com/PabloVillagran/SO1Nino/wiki/reboot)
+3. [shutdown_success](https://github.com/PabloVillagran/SO1Nino/wiki/shutdow_success)
 
 boot.c
-*  kmain
-* clear
-* draw
-* print
-* debugKeyPress
-* atoi
-* itoa
-* printc
-* charByCode
-* cursor
-* backSpace
-* concat
-* strlen
+*  [kmain](https://github.com/PabloVillagran/SO1Nino/wiki/kmain)
+* [clear](https://github.com/PabloVillagran/SO1Nino/wiki/clear)
+* [draw](https://github.com/PabloVillagran/SO1Nino/wiki/draw)
+* [print](https://github.com/PabloVillagran/SO1Nino/wiki/print)
+* [debugKeyPress](https://github.com/PabloVillagran/SO1Nino/wiki/debugKeyPress)
+* [atoi](https://github.com/PabloVillagran/SO1Nino/wiki/atoi)
+* [itoa](https://github.com/PabloVillagran/SO1Nino/wiki/itoa)
+* [printc](https://github.com/PabloVillagran/SO1Nino/wiki/printc)
+* [charByCode](https://github.com/PabloVillagran/SO1Nino/wiki/charByCode)
+* [cursor](https://github.com/PabloVillagran/SO1Nino/wiki/cursor)
+* [backSpace](https://github.com/PabloVillagran/SO1Nino/wiki/backSpace)
+* [concat](https://github.com/PabloVillagran/SO1Nino/wiki/concat)
+* [strlen](https://github.com/PabloVillagran/SO1Nino/wiki/strlen)
 * funBegins
 * equals
 * sumar
