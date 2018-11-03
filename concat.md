@@ -1,5 +1,5 @@
 # concat
-Es una función de void que tiene como propósito asignar los elementos de s2 a s1, con la condición de que j no puede '\0' y designa ultimo un colocar en s1 : '\0'
+El objetivo original de la función es combinar dos cadenas de caracteres en una sola. No se utilizó la función en el sistema y necesita revisión.
 
 Definición de función concat
 
